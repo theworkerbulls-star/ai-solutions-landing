@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI Solutions — Practical AI for real teams</title>
+  <meta name="description" content="AI Solutions helps teams automate workflows, generate content, and build dashboards with practical, cost-aware AI systems." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <a class="brand" href="#top" aria-label="AI Solutions home">
+        <span class="logo" aria-hidden="true">AI</span>
+        <span class="brand-text">AI Solutions</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#services">Services</a>
+        <a href="#how">How it works</a>
+        <a href="#contact" class="btn btn--small">Talk to us</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <p class="eyebrow">Professional. Calm. Outcome-focused.</p>
+          <h1>Practical AI systems that save time, reduce errors, and make reporting painless.</h1>
+          <p class="subhead">
+            We build narrow, reliable automations—workflow orchestration, dashboards, and content pipelines—so your team can move faster without adding complexity.
+          </p>
+
+          <div class="cta-row">
+            <a class="btn" href="#contact">Request a quick consult</a>
+            <a class="btn btn--ghost" href="#services">See services</a>
+          </div>
+
+          <ul class="proof">
+            <li>Fast delivery (days, not months)</li>
+            <li>Clear scope, clear outputs</li>
+            <li>Cost-aware (built around your budget + API limits)</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h2 class="card-title">What we deliver</h2>
+          <div class="card-list">
+            <div class="card-item">
+              <h3>Workflow Automation</h3>
+              <p>Automate repetitive ops: intake → routing → follow-up → handoff, with audit trails.</p>
+            </div>
+            <div class="card-item">
+              <h3>Reporting Dashboards</h3>
+              <p>Simple dashboards that surface key metrics, flags, and weekly summaries.</p>
+            </div>
+            <div class="card-item">
+              <h3>Content Systems</h3>
+              <p>Generate and schedule consistent content with brand guardrails and templates.</p>
+            </div>
+          </div>
+          <p class="fine">No hype. Just systems that work.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section">
+      <div class="container">
+        <h2>Services</h2>
+        <p class="section-sub">Pick one problem. We solve it cleanly.</p>
+
+        <div class="grid">
+          <article class="tile">
+            <h3>AI Workflow Automation</h3>
+            <p>Automate processes like onboarding, invoicing, reminders, approvals, and follow-ups.</p>
+            <ul>
+              <li>Design + build + handover</li>
+              <li>Integrations: email, forms, CRMs, spreadsheets</li>
+              <li>Monitoring + failure handling</li>
+            </ul>
+          </article>
+
+          <article class="tile">
+            <h3>AI Reporting Dashboards</h3>
+            <p>Turn messy reporting into a single view your team trusts.</p>
+            <ul>
+              <li>Weekly/monthly summaries</li>
+              <li>Exception/flag dashboards</li>
+              <li>Exec-ready outputs</li>
+            </ul>
+          </article>
+
+          <article class="tile">
+            <h3>AI Content Systems</h3>
+            <p>Create consistent content in bulk with clear review steps.</p>
+            <ul>
+              <li>30-day content calendars</li>
+              <li>Brand voice templates</li>
+              <li>Scheduling + approvals</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="how" class="section section--alt">
+      <div class="container">
+        <h2>How it works</h2>
+        <div class="steps">
+          <div class="step">
+            <span class="step-num">1</span>
+            <h3>Quick discovery</h3>
+            <p>We map your current process and define the smallest useful system.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">2</span>
+            <h3>Build + iterate</h3>
+            <p>We ship a working v1, then tighten based on real use.</p>
+          </div>
+          <div class="step">
+            <span class="step-num">3</span>
+            <h3>Handover</h3>
+            <p>Documentation, training, and clear ownership. No lock-in.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="section-sub">Send a short brief. We’ll reply with next steps and an honest scope.</p>
+
+        <form class="form" action="#" method="post" onsubmit="return false;">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" autocomplete="name" required>
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@company.com" autocomplete="email" required>
+          </label>
+          <label>
+            What are you trying to automate or improve?
+            <textarea name="message" rows="5" placeholder="Example: We manually compile weekly reports from 5 spreadsheets and email them to stakeholders." required></textarea>
+          </label>
+          <div class="form-row">
+            <button class="btn" type="submit">Send (demo)</button>
+            <p class="fine">This demo form doesn’t submit anywhere yet.</p>
+          </div>
+        </form>
+
+        <div class="contact-alt">
+          <p><strong>Prefer email?</strong> <a href="mailto:hello@aisolutions.example">hello@aisolutions.example</a></p>
+          <p class="fine">Replace with your real address.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> AI Solutions. All rights reserved.</p>
+      <p class="fine">Built with a focus on scope, clarity, and outcomes.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
